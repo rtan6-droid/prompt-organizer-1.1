@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Organizer 1.1 Official",
+  "description": "An intelligent application that uses AI to analyze text files (like scripts), extracting and organizing the content into individual 'scene' or 'prompt' blocks. Each block has a copy button, and copied blocks are highlighted for easy tracking.",
+  "requestFramePermissions": []
+}
